@@ -19,7 +19,9 @@ cause. Its expected finds are dark comets, spent rocket stages and data errors.
 | The residuals behind a plot | `get_object_residuals` |
 | New findings (flagged here, gravity-only at JPL) | `list_new_candidates` |
 | How well it works | `get_validation`, `get_benchmark` |
-| Interstellar visitors and the watch (runs on demand) | `watch_status`, `latest_alerts`, `subscribe` (feed links for a filter; pull-based) |
+| Is this object unbound from the Sun (an interstellar visitor)? | `check_interstellar` |
+| What the watch refits, and its interstellar table | `get_watchlist` |
+| Interstellar visitors and the watch | `watch_status`, `latest_alerts`, `subscribe` (feed links for a filter; pull-based) |
 | How it works | `get_method` |
 
 The server is hosted at `https://karman.si/mcp` (MCP over HTTP, read-only, no account or key). The Claude Code
