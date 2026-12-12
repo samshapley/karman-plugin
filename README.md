@@ -24,3 +24,18 @@ clawhub install karman
 ## Care with words
 
 Karman reports nothing to anyone and is not an official warning service. A label is the most likely cause on the evidence, not an identification. "Unexplained" objects are only ever a count.
+
+## Skills
+
+| Skill | Use it for |
+|---|---|
+| `karman` | which tool answers which question, and how to word the answers |
+| `explain-object` | one body's status, cause, evidence and credits |
+| `check-interstellar` | whether an object is unbound from the Sun, and how sure that is |
+
+## Tool names (0.3.0)
+
+The MCP tools now have one naming style: `list_bodies` (new: bodies by status), `search_bodies`, `get_body`,
+`explain_body`, `get_residuals`, `list_alerts`, `get_watch_status`, `subscribe_alerts`. The old names still answer for
+one release and say what they are now called.
+
